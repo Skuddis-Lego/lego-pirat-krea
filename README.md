@@ -3,6 +3,10 @@
 Gratis print-selv krea med Kaptajn Rødskæg fra de klassiske LEGO Pirates – lavet til YouTube-kanalen
 [Skuddi's LEGO](https://www.youtube.com/@Skuddis-LEGO).
 
+### ▶️ Se videoen
+
+<a href="https://www.youtube.com/shorts/aJIUQlOnCSI"><img src="https://i.ytimg.com/vi/aJIUQlOnCSI/oar2.jpg" alt="Jeg har lavet GRATIS LEGO pirat-krea, du kan printe!" width="240"></a>
+
 | Print | Hvad |
 |-------|------|
 | [Kopitegninger](kaptajn-roedskaeg-kopitegninger.pdf) | 11 tegninger at farve |
