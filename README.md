@@ -11,6 +11,7 @@ Gratis print-selv krea med Kaptajn Rødskæg fra de klassiske LEGO Pirates – l
 |-------|------|
 | [Kopitegninger](kaptajn-roedskaeg-kopitegninger.pdf) | 11 tegninger at farve |
 | [Perleplader](kaptajn-roedskaeg-perleplader.pdf) | 5 mønstre til den lille firkantede plade med 14 x 14 pinde (Hama midi) |
+| [Stor perleplade](kaptajn-roedskaeg-stor-perleplade.pdf) | 5 store mønstre til den store firkantede plade med 29 x 29 pinde (Hama midi): Rødskægs hoved, hele Rødskæg, piratflaget, skattekisten og skibet Barracuda – ét pr. side med perleliste |
 | [3D-papirfigur](kaptajn-roedskaeg-papirfigur.pdf) · [farv selv](kaptajn-roedskaeg-papirfigur-farv-selv.pdf) | Klip, fold og lim en 18 cm høj Rødskæg |
 
 Alle sider er A4. **Print i 100 % / "faktisk størrelse"** (ikke "tilpas til side"), så passer perlemønstrene under pladen.
